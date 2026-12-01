@@ -1,0 +1,62 @@
+{
+  "_说明": "分镜详案模板 —— 分镜专家团按 references/STORYBOARD.md 的8项元素规范填写，每个场景的每个元素都要具体。",
+  "_下游": "03b-scene-gen.py 用本文件生成 Scene.tsx；03-assets.py 用 assetId 生成素材采购单",
+  "scenes": [
+    {
+      "id": "opening",
+      "name": "开场钩子",
+      "durationHint": "按内容分配",
+      "background": {
+        "type": "gradient",
+        "css": "radial-gradient(circle at 50% 45%, #123A6B 0%, #06142E 72%)",
+        "source": "",
+        "assetId": "",
+        "overlay": ["细网格 opacity0.14", "暗化蒙版0.72"]
+      },
+      "subjects": [
+        { "name": "线框信封", "type": "shape", "desc": "620x400 青蓝#2DD4FF opacity0.35 呼吸缩放", "assetId": "" },
+        { "name": "红色鱼钩", "type": "shape", "desc": "从信封弹出，贝塞尔曲线，倒刺", "assetId": "" }
+      ],
+      "texts": [
+        { "content": "你以为收到的是邮件，其实是别人递来的钩子", "type": "金句", "size": 56, "color": "#FFC93C", "pos": "top", "isData": false },
+        { "content": "账号异常，请立即验证", "type": "弹窗", "size": 30, "color": "#FFD9D9", "pos": "center", "isData": false }
+      ],
+      "decorations": [
+        { "name": "漂浮粒子", "desc": "40个琥珀色粒子缓慢上升" },
+        { "name": "红色光晕", "desc": "弹窗周围 box-shadow 0 0 40px #FF3B3B44" }
+      ],
+      "dataViz": [],
+      "audio": [
+        { "name": "提示音", "type": "notification", "assetId": 2869, "timing": "场景开始", "volume": 0.22 }
+      ],
+      "zOrder": ["渐变背景", "网格", "信封", "鱼钩", "弹窗", "金句文字"],
+      "camera": "缓慢推近，末段0.5秒硬切黑"
+    },
+    {
+      "id": "damage",
+      "name": "危害数据",
+      "background": {
+        "type": "image",
+        "css": "",
+        "source": "pexels",
+        "assetId": 3803517,
+        "overlay": ["暗蓝蒙版0.84"]
+      },
+      "subjects": [
+        { "name": "数据卡片", "type": "ui", "desc": "冷蓝面板+青色边框", "assetId": "" }
+      ],
+      "texts": [
+        { "content": "22%", "type": "数据", "size": 180, "color": "#FFC93C", "pos": "center", "isData": true, "source": "Verizon DBIR 2025 Figure 84" }
+      ],
+      "decorations": [
+        { "name": "数据条", "desc": "琥珀色条形从0增长到22%" }
+      ],
+      "dataViz": [
+        { "type": "数字滚动+条形", "target": 22, "unit": "%", "source": "Verizon DBIR 2025", "caveat": "安全事件口径，非泄露占比" }
+      ],
+      "audio": [],
+      "zOrder": ["背景图", "暗化", "网格", "数据卡", "数字", "数据条"],
+      "camera": "静止，数字滚动驱动注意力"
+    }
+  ]
+}

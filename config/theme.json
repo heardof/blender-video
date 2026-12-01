@@ -1,0 +1,12 @@
+{
+  "_runtime": {
+    "workdir": ""
+  },
+  "step1_主题": {
+    "topic": "",
+    "videoTitle": "",
+    "targetAudience": "通用",
+    "totalDurationTarget": 10
+  },
+  "step2_内容": {}
+}

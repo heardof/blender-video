@@ -1,0 +1,13 @@
+.git/
+__pycache__/
+*.pyc
+*.pyo
+out/
+videos/
+*.blend
+*.blend1
+*.mp4
+*.frames/
+stills/
+*.log
+.DS_Store

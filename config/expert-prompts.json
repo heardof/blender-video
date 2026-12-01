@@ -1,0 +1,6 @@
+{
+  "_说明": "本文件为兼容旧链路的镜像。单一事实源是 config/production-team.json（25 位专家的完整提示词/任务/验收）。运行 python scripts/01-outline.py 会按项目上下文重新生成本文件；完整任务书用 python scripts/16-team-dispatch.py step <n>。",
+  "security": "（占位）运行 01-outline.py 后由 production-team.json 的 domain-expert 填充",
+  "writer": "（占位）运行 01-outline.py 后由 production-team.json 的 screenwriter 填充",
+  "asset": "（占位）运行 01-outline.py 后由 production-team.json 的 asset-supervisor 填充"
+}
