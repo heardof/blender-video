@@ -35,6 +35,24 @@ ffmpeg h264 + aac  →  out/final.mp4
 
 **要改画面就改规格数值再重跑构建器。禁止字符串替换改场景。**
 
+## 安装
+
+克隆到技能目录即可被识别，不需要构建步骤：
+
+```bash
+git clone https://github.com/heardof/blender-video.git \
+  ~/.doubao/agent_mode/workspace/.user_skills/my-blender-video
+```
+
+只有两个前置条件：
+
+1. **Python 3.10+**（脚本全用标准库，无第三方依赖）
+2. **Blender 4.5 LTS**（无头 Cycles 即可，不需要显卡）。没装的话跑 `scripts/blender_env.py`，
+   它会按可用镜像源下载并解压到项目内 `tools/blender`，不污染系统路径。
+
+Blender 体积 378 MB，不进仓库；`assets/` 也不放模型与贴图，素材按
+`references/ASSET-SOURCES.md` 现场下载。
+
 ## 快速上手
 
 ```bash
